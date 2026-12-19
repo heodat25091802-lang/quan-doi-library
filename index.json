@@ -1,1 +1,107 @@
-
+[
+  {
+    "id": "001",
+    "name": "Quốc tế ca",
+    "tags": ["quoc te ca", "15 bai hat quy dinh"],
+    "category": "song",
+    "path": "songs/01-quoc-te-ca.mp3"
+  },
+  {
+    "id": "002",
+    "name": "Tiến quân ca (Quốc ca)",
+    "tags": ["tien quan ca", "quoc ca", "chao co", "15 bai hat quy dinh"],
+    "category": "song",
+    "path": "songs/02-tien-quan-ca.mp3"
+  },
+  {
+    "id": "003",
+    "name": "Ca ngợi Hồ Chủ tịch",
+    "tags": ["ca ngoi ho chu tich", "bac ho", "15 bai hat quy dinh"],
+    "category": "song",
+    "path": "songs/03-ca-ngoi-ho-chu-tich.mp3"
+  },
+  {
+    "id": "004",
+    "name": "Chào mừng Đảng Cộng sản Việt Nam",
+    "tags": ["chao mung dang cong san viet nam", "dang", "15 bai hat quy dinh"],
+    "category": "song",
+    "path": "songs/04-chao-mung-dang-cong-san-viet-nam.mp3"
+  },
+  {
+    "id": "005",
+    "name": "Vì Nhân dân quên mình",
+    "tags": ["vi nhan dan quen minh", "15 bai hat quy dinh"],
+    "category": "song",
+    "path": "songs/05-vi-nhan-dan-quen-minh.mp3"
+  },
+  {
+    "id": "006",
+    "name": "Giải phóng Điện Biên",
+    "tags": ["giai phong dien bien", "dien bien phu", "15 bai hat quy dinh"],
+    "category": "song",
+    "path": "songs/06-giai-phong-dien-bien.mp3"
+  },
+  {
+    "id": "007",
+    "name": "Tiến bước dưới quân kỳ",
+    "tags": ["tien buoc duoi quan ky", "quan ky", "15 bai hat quy dinh"],
+    "category": "song",
+    "path": "songs/07-tien-buoc-duoi-quan-ky.mp3"
+  },
+  {
+    "id": "008",
+    "name": "Bác đang cùng chúng cháu hành quân",
+    "tags": ["bac dang cung chung chau hanh quan", "15 bai hat quy dinh"],
+    "category": "song",
+    "path": "songs/08-bac-dang-cung-chung-chau-hanh-quan.mp3"
+  },
+  {
+    "id": "009",
+    "name": "Thanh niên làm theo lời Bác (Đoàn ca)",
+    "tags": ["thanh nien lam theo loi bac", "doan ca", "15 bai hat quy dinh"],
+    "category": "song",
+    "path": "songs/09-thanh-nien-lam-theo-loi-bac.mp3"
+  },
+  {
+    "id": "010",
+    "name": "Hát mãi khúc quân hành",
+    "tags": ["hat mai khuc quan hanh", "quan hanh", "15 bai hat quy dinh"],
+    "category": "song",
+    "path": "songs/10-hat-mai-khuc-quan-hanh.mp3"
+  },
+  {
+    "id": "011",
+    "name": "Như có Bác trong ngày vui đại thắng",
+    "tags": ["nhu co bac trong ngay vui dai thang", "bac ho", "15 bai hat quy dinh"],
+    "category": "song",
+    "path": "songs/11-nhu-co-bac-trong-ngay-dai-thang.mp3"
+  },
+  {
+    "id": "012",
+    "name": "Trái tim người chiến sĩ",
+    "tags": ["trai tim nguoi chien si", "15 bai hat quy dinh"],
+    "category": "song",
+    "path": "songs/12-trai-tim-nguoi-chien-si.mp3"
+  },
+  {
+    "id": "013",
+    "name": "Cuộc đời vẫn đẹp sao",
+    "tags": ["cuoc doi van dep sao", "15 bai hat quy dinh"],
+    "category": "song",
+    "path": "songs/13-cuoc-doi-van-dep-sao.mp3"
+  },
+  {
+    "id": "014",
+    "name": "Ước mơ chiến sĩ",
+    "tags": ["uoc mo chien si", "15 bai hat quy dinh"],
+    "category": "song",
+    "path": "songs/14-uoc-mo-chien-si.mp3"
+  },
+  {
+    "id": "015",
+    "name": "Tổ quốc trong tim",
+    "tags": ["to quoc trong tim", "15 bai hat quy dinh"],
+    "category": "song",
+    "path": "songs/15-to-quoc-trong-tim.mp3"
+  }
+]
